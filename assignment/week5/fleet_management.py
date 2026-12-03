@@ -73,6 +73,7 @@ def generate_fleet_manifest(fleet_list, days):
 if __name__ == "__main__":
     print("TEST 1: abstract class")
     try:
+        # pyrefly: ignore[bad-instantiation]
         Vehicle("V000", "Generic", 50.0)
     except TypeError as error:
         print("TypeError:", error)
